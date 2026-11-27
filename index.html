@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f5f0e7">
+<meta name="theme-color" content="#fff7f8">
 <title>a little diary for raney</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f8f5ed;--paper2:#fffdf7;--ink:#34372f;--muted:#858477;--sage:#9ba58b;--sage-dark:#65715e;--rose:#c98f91;--line:#e8e1d4;--shadow:0 18px 55px #4c49351a}
+:root{--paper:#fff7f8;--paper2:#fffafb;--ink:#40343a;--muted:#9a858d;--sage:#e8cbd3;--sage-dark:#a96f80;--rose:#cf8fa1;--line:#f0dfe4;--shadow:0 18px 55px #6b3d4a16}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#eae7dd;color:var(--ink);font-family:"DM Sans",sans-serif;min-height:100vh}
+body{margin:0;background:#f3e7eb;color:var(--ink);font-family:"DM Sans",sans-serif;min-height:100vh}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");z-index:5}
 button{font:inherit;cursor:pointer}
-.shell{width:min(920px,calc(100% - 28px));margin:28px auto 70px;background:var(--paper);min-height:calc(100vh - 56px);box-shadow:var(--shadow);border:1px solid #fffdf8;position:relative}
+.shell{width:min(920px,calc(100% - 28px));margin:28px auto 70px;background:var(--paper);min-height:calc(100vh - 56px);box-shadow:var(--shadow);border:1px solid #fffafb;position:relative}
 .topline{display:flex;justify-content:space-between;align-items:center;padding:17px 30px;border-bottom:1px solid var(--line);font:10px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .topline .mark{color:var(--sage-dark)}
 .page{display:none;padding:clamp(30px,7vw,76px) clamp(22px,8vw,88px);min-height:650px;animation:appear .45s ease}
@@ -31,19 +31,19 @@ p{line-height:1.85;color:#66675d}
 .rule{height:1px;background:var(--line);margin:28px 0}
 .actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:34px}
 .btn{border:1px solid var(--sage-dark);background:var(--sage-dark);color:white;padding:13px 21px;border-radius:2px;font-size:12px;letter-spacing:.06em;transition:.2s}
-.btn:hover{background:#4f5b49;transform:translateY(-2px)}
+.btn:hover{background:#91596b;transform:translateY(-2px)}
 .btn.secondary{background:transparent;color:var(--sage-dark)}
-.btn.secondary:hover{background:#edf0e8}
+.btn.secondary:hover{background:#f8e9ed}
 .text-link{border:0;background:none;color:var(--sage-dark);text-decoration:underline;text-underline-offset:4px;font-size:12px;padding:10px 0}
 .cover{display:grid;grid-template-columns:1fr .82fr;gap:34px;align-items:center;min-height:510px}
 .cover-copy{padding:12px 0}
 .cover-note{font:22px "Caveat",cursive;color:var(--rose);transform:rotate(-3deg);display:inline-block;margin:5px 0 24px}
-.cover-photo{position:relative;background:#e5e2d7;padding:12px 12px 43px;box-shadow:5px 9px 24px #3d3a2b24;transform:rotate(2.5deg);max-width:290px;margin:auto}
-.cover-photo img{width:100%;height:350px;object-fit:cover;display:block;background:#d8d7ca}
-.cover-photo:after{content:"a little piece of you";position:absolute;bottom:11px;left:0;right:0;text-align:center;font:20px "Caveat",cursive;color:#777568}
-.stamp{position:absolute;right:-18px;top:20px;background:#d8dfd0;color:#596653;padding:11px 14px;font:11px "DM Mono",monospace;transform:rotate(8deg)}
+.cover-photo{position:relative;background:#f0e1e5;padding:12px 12px 43px;box-shadow:5px 9px 24px #3d3a2b24;transform:rotate(2.5deg);max-width:290px;margin:auto}
+.cover-photo img{width:100%;height:350px;object-fit:cover;display:block;background:#ead9df}
+.cover-photo:after{content:"a little piece of you";position:absolute;bottom:11px;left:0;right:0;text-align:center;font:20px "Caveat",cursive;color:#987d86}
+.stamp{position:absolute;right:-18px;top:20px;background:#f0dce2;color:#92596b;padding:11px 14px;font:11px "DM Mono",monospace;transform:rotate(8deg)}
 .entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:32px 0}
-.entry{border:1px solid var(--line);padding:22px;background:#fbf9f2;min-height:135px}
+.entry{border:1px solid var(--line);padding:22px;background:#fffafb;min-height:135px}
 .entry small{font:10px "DM Mono",monospace;color:var(--sage-dark);letter-spacing:.12em;text-transform:uppercase}
 .entry h3{font:24px "Playfair Display",serif;font-weight:500;margin:12px 0 5px}
 .entry p{font-size:13px;margin:0}
@@ -51,16 +51,16 @@ p{line-height:1.85;color:#66675d}
 .polaroid{background:#fffefa;padding:10px 10px 35px;box-shadow:0 7px 20px #39372812;transform:rotate(-1.5deg)}
 .polaroid:nth-child(2){transform:rotate(1.8deg);margin-top:22px}
 .polaroid:nth-child(3){transform:rotate(-.5deg);margin-top:5px}
-.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#e6e3d9}
-.polaroid b{display:block;font:21px "Caveat",cursive;text-align:center;margin-top:8px;color:#6d7163}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#f0e0e5}
+.polaroid b{display:block;font:21px "Caveat",cursive;text-align:center;margin-top:8px;color:#986879}
 .polaroid span{display:block;text-align:center;font:9px "DM Mono",monospace;color:#999486;margin-top:3px;text-transform:uppercase;letter-spacing:.08em}
 .quote{border-left:2px solid var(--rose);padding:4px 0 4px 22px;margin:28px 0;font:italic 25px/1.5 "Playfair Display",serif;color:#66675d}
-.question{background:#eeeee5;padding:25px;margin:30px 0}
+.question{background:#f8e9ed;padding:25px;margin:30px 0}
 .question-title{font:26px "Playfair Display",serif;margin:0 0 18px}
 .options{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.option{background:#faf9f3;border:1px solid #d9ddcf;color:#4d5848;padding:15px;text-align:left;transition:.2s}
-.option:hover{background:#e4e9dd}
-.reveal{display:none;margin-top:18px;padding:18px;background:#fffdf7;border:1px dashed var(--rose);font:23px "Caveat",cursive;color:#6a705f}
+.option{background:#fffafb;border:1px solid #e8cbd4;color:#86596a;padding:15px;text-align:left;transition:.2s}
+.option:hover{background:#f4dfe6}
+.reveal{display:none;margin-top:18px;padding:18px;background:#fffdf7;border:1px dashed var(--rose);font:23px "Caveat",cursive;color:#9b6376}
 .reveal.show{display:block;animation:appear .35s}
 .note-list{display:grid;gap:0;margin:32px 0;border-top:1px solid var(--line)}
 .note{padding:17px 5px;border-bottom:1px solid var(--line);display:flex;gap:17px;align-items:flex-start}
@@ -73,10 +73,10 @@ p{line-height:1.85;color:#66675d}
 .footer{border-top:1px solid var(--line);padding:18px 30px;display:flex;justify-content:space-between;gap:10px;color:var(--muted);font:9px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
 .page-nav{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:25px;margin-top:45px}
 .page-nav span{font:10px "DM Mono",monospace;color:var(--muted);letter-spacing:.1em}
-.music{position:fixed;right:22px;bottom:20px;z-index:8;border:1px solid #7b876f;background:#f8f5ed;color:#596653;padding:12px 16px;border-radius:30px;font-size:11px;box-shadow:0 5px 18px #39372818}
-.music:hover{background:#e9ede3}
+.music{position:fixed;right:22px;bottom:20px;z-index:8;border:1px solid #7b876f;background:#f8f5ed;color:#92596b;padding:12px 16px;border-radius:30px;font-size:11px;box-shadow:0 5px 18px #39372818}
+.music:hover{background:#f8e7ec}
 .confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:10}
-.confetti i{position:absolute;top:-20px;width:8px;height:13px;background:#c98f91;animation:fall 3.8s linear forwards}
+.confetti i{position:absolute;top:-20px;width:8px;height:13px;background:#cf8fa1;animation:fall 3.8s linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
 @media(max-width:650px){.shell{margin:10px auto 75px;width:calc(100% - 16px)}.topline{padding:14px 17px}.page{min-height:unset;padding:36px 23px 45px}.cover{grid-template-columns:1fr;gap:25px;text-align:center}.cover-photo{max-width:220px}.cover-photo img{height:265px}.cover .lead{margin-inline:auto}.polaroids{gap:9px}.polaroid{padding:6px 6px 27px}.polaroid b{font-size:17px}.polaroid span{font-size:7px}.entry-grid{gap:9px}.entry{padding:15px;min-height:125px}.entry h3{font-size:20px}.letter-paper{font-size:13px}.footer{padding:15px;flex-direction:column}.music{right:12px;bottom:12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
@@ -119,9 +119,9 @@ p{line-height:1.85;color:#66675d}
     <h2>look how far<br>we've <i>come.</i></h2>
     <p class="lead">not every memory fits in one little website, but these photos felt like a good place to start.</p>
     <div class="polaroids" id="timeline">
-      <div class="polaroid"><img src="images/smp.png" alt="SMP memory"><b>di laptop adanya ini hehe</b><span>somewhere in between</span></div>
-      <div class="polaroid"><img src="images/sma.png" alt="SMA memory"><b>SMA doksli hilang</b><span>growing up, apparently</span></div>
-      <div class="polaroid"><img src="images/now.png" alt="Raney today"><b>BUT right now</b><span>20 looks good on you</span></div>
+      <div class="polaroid"><img src="images/smp.png" alt="SMP memory"><b>SMP days</b><span>somewhere in between</span></div>
+      <div class="polaroid"><img src="images/sma.png" alt="SMA memory"><b>SMA days</b><span>growing up, apparently</span></div>
+      <div class="polaroid"><img src="images/now.png" alt="Raney today"><b>right now</b><span>20 looks good on you</span></div>
     </div>
     <p class="hand">wish we could tell our younger selves we'd get here.</p>
     <div class="page-nav"><button class="text-link" onclick="go(2)">← previous page</button><button class="btn" onclick="go(4)">next memory →</button></div>
@@ -139,7 +139,7 @@ p{line-height:1.85;color:#66675d}
         <button class="option" onclick="reveal()">the you right now</button>
         <button class="option" onclick="reveal()">the you that is yet to come</button>
       </div>
-      <div class="reveal" id="reveal">wronggg. the answer is all of them, obviously. i get to love every version of you. asik gombal ♡</div>
+      <div class="reveal" id="reveal">wronggg. the answer is all of them, obviously. i get to love every version of you. ♡</div>
     </div>
     <div class="page-nav"><button class="text-link" onclick="go(3)">← previous page</button><button class="btn" onclick="go(5)">okay, next →</button></div>
   </section>
@@ -214,7 +214,7 @@ function celebrate(){
   for(let i=0;i<100;i++){
     const bit=document.createElement("i");
     bit.style.left=Math.random()*100+"%";
-    bit.style.background=["#c98f91","#9ba58b","#d7bd83","#b8b6a4"][i%4];
+    bit.style.background=["#cf8fa1","#e8cbd3","#d7aeb9","#f0d6dc"][i%4];
     bit.style.animationDelay=Math.random()*1.2+"s";
     bit.style.transform=`rotate(${Math.random()*360}deg)`;
     holder.appendChild(bit);
