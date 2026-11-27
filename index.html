@@ -3,215 +3,224 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>for raney ♡</title>
+<meta name="theme-color" content="#f5f0e7">
+<title>a little diary for raney</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Patrick+Hand&display=swap');
-:root{--pink:#ff7eae;--light:#fff4f8;--soft:#ffd9e7;--dark:#5d3144}
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:"DM Sans",sans-serif;color:var(--dark)}
-body{
-  background:radial-gradient(circle at 10% 15%,#ffd9e7 0 2px,transparent 3px),
-  radial-gradient(circle at 85% 20%,#ffc5dc 0 2px,transparent 3px),
-  linear-gradient(135deg,#fff7fa,#ffe8f1);background-size:70px 70px,90px 90px,100% 100%;overflow-x:hidden
-}
-button{
-  font:inherit;cursor:pointer
-}
-  .screen{
-  display:none;min-height:100vh;
-  padding:28px 18px;
-  align-items:center;
-  justify-content:center
-}.screen.active{display:flex}
-.window{
-  width:min(900px,100%);
-  background:rgba(255,250,253,.94);
-  border:2px solid #f4a6c3;
-  border-radius:22px;box-shadow:0 18px 50px rgba(157,73,107,.16);
-  overflow:hidden
-}
-.bar{
-  height:44px;
-  background:#ffd6e5;
-  border-bottom:2px solid #f4a6c3;
-  display:flex;
-  align-items:center;
-  padding:0 15px;gap:7px
-}
-.dot{
-  width:11px;
-  height:11px;
-  border-radius:50%;
-  background:#fff;
-  border:1px solid #df8daa
-}
-.content{
-  padding:48px 34px
-}
-.center{
-  text-align:center
-}
-.script{
-  font-family:"Patrick Hand",cursive
-}
-h1,h2{
-  margin:0 0 14px
-}
-h1{
-  font-size:clamp(42px,8vw,82px);
-  line-height:.95;color:#ed5f96
-}
-h2{
-  font-size:clamp(28px,5vw,48px);
-  color:#ed5f96
-}
-p{line-height:1.7}
-.btn{
-  border:2px solid #ec6b9d;
-  background:#ff83ae;
-  color:white;
-  border-radius:999px;
-  padding:13px 24px;
-  font-weight:700;
-  box-shadow:0 5px 0 #d95788;
-  transition:.15s
-}
-.btn:hover{
-  transform:translateY(-2px);
-  box-shadow:0 7px 0 #d95788
-}
-.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #d95788}
-.mini{font-size:13px;opacity:.7}
-.bunny{font-size:58px;margin-bottom:15px}
-.sticker{
-  display:inline-block;
-  background:#fff;
-  border:1px solid #f0aac5;
-  padding:9px 14px;
-  transform:rotate(-3deg);
-  box-shadow:3px 4px 0 #f6c4d7;
-  margin:7px;
-  font-family:"Patrick Hand",cursive;
-  font-size:20px
-}
-.progress{
-  height:24px;
-  border:2px solid #ee7ca7;
-  border-radius:999px;
-  padding:3px;
-  margin:25px auto;
-  max-width:520px;
-  background:#fff}
-.progress span{
-  display:block;
-  width:0;
-  height:100%;
-  border-radius:999px;
-  background:#ff8bb4;
-  transition:width 1.8s
-}
-.checks{
-  text-align:left;
-  max-width:430px;
-  margin:25px auto;
-  line-height:2.2
-}
-.report{
-  display:grid;
-  grid-template-columns:160px 1fr;gap:25px;
-  align-items:center
-}
-.avatar{
-  width:160px;
-  height:190px;
-  border:2px dashed #ef91b2;
-  border-radius:18px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  background:#fff1f6;
-  padding:15px;
-  font-family:"Patrick Hand";
-  font-size:20px;
-  overflow:hidden
-}
-.avatar img{
-  width:100%;
-  height:100%;
-  object-fit:cover
-}
-.stats{display:grid;gap:10px}
-.stat{background:#fff;border:1px solid #f4bdd0;border-radius:13px;padding:12px 15px}
-.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:25px 0}.tcard{background:#fff;border:1px solid #f0b2ca;border-radius:14px;padding:14px;text-align:center}.photo{aspect-ratio:4/5;width:100%;border-radius:10px;border:2px dashed #e89ab8;display:flex;align-items:center;justify-content:center;background:#fff4f8;font-family:"Patrick Hand";font-size:17px;color:#a65a78;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.tcard b{display:block;margin-top:9px}
-.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.choice{padding:20px 10px;background:#fff;border:2px solid #f1a1bd;border-radius:18px;color:var(--dark);font-weight:700}.choice:hover{background:#fff0f6;transform:translateY(-3px)}
-.reveal{display:none;margin-top:20px;padding:22px;border-radius:18px;background:#fff0f6;border:1px solid #f1a1bd}.reveal.show{display:block}
-.letter{background:#fffdfd;border:1px solid #efb1c9;padding:35px;border-radius:8px;text-align:left;line-height:1.9;box-shadow:8px 8px 0 #ffd4e3;white-space:pre-line}.big-heart{font-size:72px;animation:pulse 1.4s infinite}@keyframes pulse{50%{transform:scale(1.1)}}
-.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:99}.confetti i{position:absolute;width:9px;height:15px;background:#ff75a7;top:-20px;animation:fall 3s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
-.music{position:fixed;right:15px;bottom:15px;z-index:20;background:#fff;border:2px solid #ef8db0;border-radius:999px;padding:10px 15px;color:#9a496b;font-weight:700;box-shadow:0 5px 15px #d98ba733}
-@media(max-width:650px){.content{padding:35px 20px}.report{grid-template-columns:1fr}.avatar{margin:auto}.timeline{grid-template-columns:repeat(2,1fr)}.choices{grid-template-columns:repeat(2,1fr)}}
+:root{--paper:#f8f5ed;--paper2:#fffdf7;--ink:#34372f;--muted:#858477;--sage:#9ba58b;--sage-dark:#65715e;--rose:#c98f91;--line:#e8e1d4;--shadow:0 18px 55px #4c49351a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#eae7dd;color:var(--ink);font-family:"DM Sans",sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");z-index:5}
+button{font:inherit;cursor:pointer}
+.shell{width:min(920px,calc(100% - 28px));margin:28px auto 70px;background:var(--paper);min-height:calc(100vh - 56px);box-shadow:var(--shadow);border:1px solid #fffdf8;position:relative}
+.topline{display:flex;justify-content:space-between;align-items:center;padding:17px 30px;border-bottom:1px solid var(--line);font:10px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.topline .mark{color:var(--sage-dark)}
+.page{display:none;padding:clamp(30px,7vw,76px) clamp(22px,8vw,88px);min-height:650px;animation:appear .45s ease}
+.page.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.kicker{font:10px "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-dark);margin-bottom:18px}
+h1,h2{font-family:"Playfair Display",serif;font-weight:500;letter-spacing:-.035em}
+h1{font-size:clamp(52px,9vw,92px);line-height:.98;margin:0 0 22px}
+h2{font-size:clamp(36px,6vw,58px);line-height:1.06;margin:0 0 18px}
+p{line-height:1.85;color:#66675d}
+.lead{font-size:16px;max-width:540px}
+.hand{font:26px "Caveat",cursive;color:var(--rose)}
+.rule{height:1px;background:var(--line);margin:28px 0}
+.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{border:1px solid var(--sage-dark);background:var(--sage-dark);color:white;padding:13px 21px;border-radius:2px;font-size:12px;letter-spacing:.06em;transition:.2s}
+.btn:hover{background:#4f5b49;transform:translateY(-2px)}
+.btn.secondary{background:transparent;color:var(--sage-dark)}
+.btn.secondary:hover{background:#edf0e8}
+.text-link{border:0;background:none;color:var(--sage-dark);text-decoration:underline;text-underline-offset:4px;font-size:12px;padding:10px 0}
+.cover{display:grid;grid-template-columns:1fr .82fr;gap:34px;align-items:center;min-height:510px}
+.cover-copy{padding:12px 0}
+.cover-note{font:22px "Caveat",cursive;color:var(--rose);transform:rotate(-3deg);display:inline-block;margin:5px 0 24px}
+.cover-photo{position:relative;background:#e5e2d7;padding:12px 12px 43px;box-shadow:5px 9px 24px #3d3a2b24;transform:rotate(2.5deg);max-width:290px;margin:auto}
+.cover-photo img{width:100%;height:350px;object-fit:cover;display:block;background:#d8d7ca}
+.cover-photo:after{content:"a little piece of you";position:absolute;bottom:11px;left:0;right:0;text-align:center;font:20px "Caveat",cursive;color:#777568}
+.stamp{position:absolute;right:-18px;top:20px;background:#d8dfd0;color:#596653;padding:11px 14px;font:11px "DM Mono",monospace;transform:rotate(8deg)}
+.entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:32px 0}
+.entry{border:1px solid var(--line);padding:22px;background:#fbf9f2;min-height:135px}
+.entry small{font:10px "DM Mono",monospace;color:var(--sage-dark);letter-spacing:.12em;text-transform:uppercase}
+.entry h3{font:24px "Playfair Display",serif;font-weight:500;margin:12px 0 5px}
+.entry p{font-size:13px;margin:0}
+.polaroids{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:36px 0}
+.polaroid{background:#fffefa;padding:10px 10px 35px;box-shadow:0 7px 20px #39372812;transform:rotate(-1.5deg)}
+.polaroid:nth-child(2){transform:rotate(1.8deg);margin-top:22px}
+.polaroid:nth-child(3){transform:rotate(-.5deg);margin-top:5px}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#e6e3d9}
+.polaroid b{display:block;font:21px "Caveat",cursive;text-align:center;margin-top:8px;color:#6d7163}
+.polaroid span{display:block;text-align:center;font:9px "DM Mono",monospace;color:#999486;margin-top:3px;text-transform:uppercase;letter-spacing:.08em}
+.quote{border-left:2px solid var(--rose);padding:4px 0 4px 22px;margin:28px 0;font:italic 25px/1.5 "Playfair Display",serif;color:#66675d}
+.question{background:#eeeee5;padding:25px;margin:30px 0}
+.question-title{font:26px "Playfair Display",serif;margin:0 0 18px}
+.options{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.option{background:#faf9f3;border:1px solid #d9ddcf;color:#4d5848;padding:15px;text-align:left;transition:.2s}
+.option:hover{background:#e4e9dd}
+.reveal{display:none;margin-top:18px;padding:18px;background:#fffdf7;border:1px dashed var(--rose);font:23px "Caveat",cursive;color:#6a705f}
+.reveal.show{display:block;animation:appear .35s}
+.note-list{display:grid;gap:0;margin:32px 0;border-top:1px solid var(--line)}
+.note{padding:17px 5px;border-bottom:1px solid var(--line);display:flex;gap:17px;align-items:flex-start}
+.note em{font:20px "Playfair Display",serif;color:var(--rose);font-style:normal}
+.note p{margin:0;font-size:14px}
+.letter-paper{white-space:pre-line;background:var(--paper2);border:1px solid #e8e1d4;padding:clamp(22px,5vw,44px);line-height:2;font-size:14px;box-shadow:8px 9px 0 #e9e4d9;position:relative}
+.letter-paper:before{content:"A LETTER FOR YOU";display:block;font:9px "DM Mono",monospace;letter-spacing:.17em;color:var(--sage-dark);margin-bottom:26px}
+.end{text-align:center;padding-top:35px}
+.end-heart{font-size:40px;color:var(--rose);margin:10px 0 20px}
+.footer{border-top:1px solid var(--line);padding:18px 30px;display:flex;justify-content:space-between;gap:10px;color:var(--muted);font:9px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.page-nav{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:25px;margin-top:45px}
+.page-nav span{font:10px "DM Mono",monospace;color:var(--muted);letter-spacing:.1em}
+.music{position:fixed;right:22px;bottom:20px;z-index:8;border:1px solid #7b876f;background:#f8f5ed;color:#596653;padding:12px 16px;border-radius:30px;font-size:11px;box-shadow:0 5px 18px #39372818}
+.music:hover{background:#e9ede3}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:10}
+.confetti i{position:absolute;top:-20px;width:8px;height:13px;background:#c98f91;animation:fall 3.8s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@media(max-width:650px){.shell{margin:10px auto 75px;width:calc(100% - 16px)}.topline{padding:14px 17px}.page{min-height:unset;padding:36px 23px 45px}.cover{grid-template-columns:1fr;gap:25px;text-align:center}.cover-photo{max-width:220px}.cover-photo img{height:265px}.cover .lead{margin-inline:auto}.polaroids{gap:9px}.polaroid{padding:6px 6px 27px}.polaroid b{font-size:17px}.polaroid span{font-size:7px}.entry-grid{gap:9px}.entry{padding:15px;min-height:125px}.entry h3{font-size:20px}.letter-paper{font-size:13px}.footer{padding:15px;flex-direction:column}.music{right:12px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
-<button class="music" onclick="openMusic()">♫ play our song</button><div id="confetti" class="confetti"></div>
+<div class="shell">
+  <header class="topline"><span class="mark">little pages, just for you</span><span id="date-label">vol. 20 · birthday edition</span></header>
 
-<section class="screen active" id="s1"><div class="window"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="content center">
-<div class="bunny">helluuw ney</div><div class="sticker" id="opening"></div><h1>happy birthday,<br><span id="name1"></span> ♡</h1><p>someone very special is turning <b id="age1"></b> today.</p><button class="btn" onclick="next(2)">click to enter ♡</button>
-</div></div></section>
+  <section class="page active" id="p1">
+    <div class="cover">
+      <div class="cover-copy">
+        <div class="kicker">a very small birthday diary · 01</div>
+        <div class="cover-note" id="opening"></div>
+        <h1>hey,<br><i id="name1">raney</i>.</h1>
+        <p class="lead">another year of you. and somehow, i've known you for almost all of them.</p>
+        <div class="actions"><button class="btn" onclick="go(2)">open this little diary ↗</button></div>
+        <p class="hand">made by sasa, with love.</p>
+      </div>
+      <div class="cover-photo"><img id="portrait" src="images/raney.png" alt="A photo of Raney"><span class="stamp">FOR YOUR<br>20TH YEAR</span></div>
+    </div>
+  </section>
 
-<section class="screen" id="s2"><div class="window"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="content center">
-<div class="sticker">IMPORTANT ANNOUNCEMENT</div><h2><span id="name2"></span>'s <span id="age2"></span>th birthday loading...</h2><p>preparing the next chapter ♡</p><div class="progress"><span id="bar"></span></div><div class="checks">☑ childhood memories<br>☑ growing up together<br>☑ becoming more amazing<br>☑ being loved very, very much</div><button class="btn" onclick="next(3)">continue →</button>
-</div></div></section>
+  <section class="page" id="p2">
+    <div class="kicker">02 · just a little introduction</div>
+    <h2>so, it's your<br><i>twentieth.</i></h2>
+    <p class="lead">i don't think i need a whole birthday report to tell you how special you are. but here's a tiny page to mark the day.</p>
+    <div class="entry-grid">
+      <article class="entry"><small>the birthday person</small><h3 id="name2">raney</h3><p>officially turning <span id="age2">20</span> today.</p></article>
+      <article class="entry"><small>our timeline</small><h3>since TK</h3><p>that's a whole lot of growing up, huh?</p></article>
+      <article class="entry"><small>current chapter</small><h3>still becoming</h3><p>and there's no rush to figure it all out.</p></article>
+      <article class="entry"><small>one thing that's certain</small><h3>very loved</h3><p>especially by this person writing all this.</p></article>
+    </div>
+    <div class="quote">“look at us. we really made it from little kids to this.”</div>
+    <div class="page-nav"><span>PAGE 02 / 07</span><button class="btn" onclick="go(3)">turn the page →</button></div>
+  </section>
 
-<section class="screen" id="s3"><div class="window"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="content">
-<div class="center"><div class="sticker">birthday report ♡</div><h2><span id="name3"></span>, age <span id="age3"></span></h2></div><div class="report"><div class="avatar" id="potrait">put favorite photo here ♡</div><div class="stats"><div class="stat"><b>name:</b> <span id="name4"></span></div><div class="stat"><b>level:</b> <span id="age4"></span> unlocked </div><div class="stat"><b>known since:</b> kindergarten!!!</div><div class="stat"><b>current status:</b> growing beautifully</div><div class="stat"><b>rarity:</b> one of one</div><div class="stat"><b>most important fact:</b> very loved</div></div></div><div class="center" style="margin-top:28px"><button class="btn" onclick="next(4)">next ♡</button></div>
-</div></div></section>
+  <section class="page" id="p3">
+    <div class="kicker">03 · a few years in between</div>
+    <h2>look how far<br>we've <i>come.</i></h2>
+    <p class="lead">not every memory fits in one little website, but these photos felt like a good place to start.</p>
+    <div class="polaroids" id="timeline">
+      <div class="polaroid"><img src="images/smp.png" alt="SMP memory"><b>SMP days</b><span>somewhere in between</span></div>
+      <div class="polaroid"><img src="images/sma.png" alt="SMA memory"><b>SMA days</b><span>growing up, apparently</span></div>
+      <div class="polaroid"><img src="images/now.png" alt="Raney today"><b>right now</b><span>20 looks good on you</span></div>
+    </div>
+    <p class="hand">wish we could tell our younger selves we'd get here.</p>
+    <div class="page-nav"><button class="text-link" onclick="go(2)">← previous page</button><button class="btn" onclick="go(4)">next memory →</button></div>
+  </section>
 
-<section class="screen" id="s4"><div class="window"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="content">
-<div class="center"><div class="sticker">from TK to now</div><h2>look how far you've come ♡</h2><p>we really grew up together ney...</p></div>
-<div class="timeline" id="timeline"></div><div class="center"><button class="btn" onclick="next(5)">keep going →</button></div>
-</div></div></section>
+  <section class="page" id="p4">
+    <div class="kicker">04 · an extremely serious question</div>
+    <h2>which version<br>of you do i love<br><i>the most?</i></h2>
+    <p>think carefully. this is a very important survey (not really).</p>
+    <div class="question">
+      <p class="question-title">choose your answer, ney:</p>
+      <div class="options">
+        <button class="option" onclick="reveal()">the little kid version</button>
+        <button class="option" onclick="reveal()">the teenage version</button>
+        <button class="option" onclick="reveal()">the you right now</button>
+        <button class="option" onclick="reveal()">the you that is yet to come</button>
+      </div>
+      <div class="reveal" id="reveal">wronggg. the answer is all of them, obviously. i get to love every version of you. ♡</div>
+    </div>
+    <div class="page-nav"><button class="text-link" onclick="go(3)">← previous page</button><button class="btn" onclick="go(5)">okay, next →</button></div>
+  </section>
 
-<section class="screen" id="s5"><div class="window"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="content center">
-<div class="sticker">very important question</div><h2>which <span id="name5"></span> do i love the most?</h2><div class="choices"><button class="choice" onclick="reveal()">maybe<br>little <span class="name"></span></button><button class="choice" onclick="reveal()">um<br>teenage <span class="name"></span></button><button class="choice" onclick="reveal()">probably<br><span class="name"></span> now</button><button class="choice" onclick="reveal()">maybe<br>future <span class="name"></span></button></div><div id="reveal" class="reveal"><b>wrong answer!!!</b><br><br>it's all of them.<br>i love you in every version of you. ♡</div><button class="btn" onclick="next(6)" style="margin-top:22px">next ♡</button>
-</div></div></section>
+  <section class="page" id="p5">
+    <div class="kicker">05 · things worth keeping</div>
+    <h2>a few things<br>to remember.</h2>
+    <p class="lead">not a list of life lessons. just some things i hope you remember, especially on the days you forget.</p>
+    <div class="note-list">
+      <div class="note"><em>01</em><p>you are allowed to grow at your own pace. no timeline can decide that for you.</p></div>
+      <div class="note"><em>02</em><p>you don't have to have everything figured out at 20. honestly, who does?</p></div>
+      <div class="note"><em>03</em><p>you have made it through every version of yourself so far. give yourself some credit.</p></div>
+      <div class="note"><em>04</em><p>you are more loved than you probably realize.</p></div>
+      <div class="note"><em>05</em><p>i'll always be proud of you — not only for what you achieve, but simply for who you are.</p></div>
+    </div>
+    <div class="page-nav"><button class="text-link" onclick="go(4)">← previous page</button><button class="btn" onclick="go(6)">one last thing… →</button></div>
+  </section>
 
-<section class="screen" id="s6"><div class="window"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="content">
-<div class="center"><div class="sticker">a little reminder</div><h2>things i hope you never forget</h2></div><div class="letter">♡ you are allowed to grow at your own pace.<br>♡ you don't have to have everything figured out at 20.<br>♡ you have made it through every version of yourself so far.<br>♡ you are more loved than you probably realize.<br>♡ and i will always be proud of you — not only for what you achieve, but simply for who you are.</div><div class="center" style="margin-top:30px"><button class="btn" onclick="next(7)">one last thing...</button></div>
-</div></div></section>
+  <section class="page" id="p6">
+    <div class="kicker">06 · from me to you</div>
+    <h2>dibaca baik-baik<br><i>please.</i></h2>
+    <p class="lead">i wrote this for you. take your time reading it, okay?</p>
+    <div class="letter-paper" id="letter"></div>
+    <div class="page-nav"><button class="text-link" onclick="go(5)">← previous page</button><button class="btn" onclick="go(7)">the last page →</button></div>
+  </section>
 
-<section class="screen" id="s7"><div class="window"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="content">
-<div class="center"><div class="sticker">from me to you ♡</div><h2>dibaca baik baik please</h2></div><div class="letter" id="letter"></div><div class="center" style="margin-top:35px"><button class="btn" onclick="next(8)">finish ♡</button></div>
-</div></div></section>
-
-<section class="screen" id="s8"><div class="window"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="content center">
-<div class="big-heart">♡</div><h1>happy <span id="age8"></span>th,<br><span id="name8"></span>!</h1><p class="script" style="font-size:28px">in this lifetime,<br>and in every version of you,<br>you'll always have me.</p><div class="sticker">forever & always</div><br><br><button class="btn" onclick="celebrate()">♡ click for confetti ♡</button><p class="mini" style="margin-top:25px">made with so much love.</p>
-</div></div></section>
-
+  <section class="page" id="p7">
+    <div class="end">
+      <div class="kicker">07 · that's all, for now</div>
+      <div class="end-heart">♡</div>
+      <h1>happy birthday,<br><i id="name7">raney</i>.</h1>
+      <p class="lead" style="margin:0 auto">i hope 20 is kind to you. and if it isn't every day, i hope you remember you have people in your corner.</p>
+      <p class="hand" style="font-size:31px;margin-top:30px">i'll be cheering for you, always.</p>
+      <div class="rule"></div>
+      <button class="btn" onclick="celebrate()">one tiny celebration, please</button>
+      <p class="hand" style="margin-top:26px">love, sasa mwaaah ♡</p>
+    </div>
+    <div class="page-nav"><button class="text-link" onclick="go(6)">← read the letter again</button><span>END OF THIS LITTLE DIARY</span></div>
+  </section>
+  <footer class="footer"><span>made with love, not a template (well, almost)</span><span>for raney · from sasa</span></footer>
+</div>
+<button class="music" onclick="openMusic()">♫ play our song</button>
+<div class="confetti" id="confetti"></div>
 <script src="raney.js"></script>
 <script>
-const b=birthday;
-document.title=`for ${b.name} ♡`;
-document.querySelectorAll("#name1,#name2,#name3,#name4,#name5,#name8").forEach(e=>e.textContent=b.name);
-document.querySelectorAll("#age1,#age2,#age3,#age4,#age8").forEach(e=>e.textContent=b.age);
-document.getElementById("opening").textContent=b.openingLine;
-document.getElementById("letter").textContent=b.letter;
-document.querySelectorAll(".name").forEach(e=>e.textContent=b.name);
-
-const labels={smp:"SMP",sma:"SMA",now:"NOW"};
-document.getElementById("timeline").innerHTML=Object.entries(b.photos).map(([key,path])=>`
-<div class="tcard"><div class="photo"><img src="${path}" alt="${labels[key]} photo" onerror="this.style.display='none';this.parentElement.innerHTML='${labels[key]} photo'"></div><b>${labels[key]}</b><span class="mini">${key==="tk"?"little "+b.name:key==="now"?b.age+" & beautiful":"growing up"}</span></div>`).join("");
-
-const first = b.potrait;
-
-if(first){
-  document.getElementById("potrait").innerHTML =
-    `<img src="${first}" alt="favorite photo"
-    onerror="this.parentElement.innerHTML='put favorite photo here ♡'">`;
+const b = birthday;
+document.title = `a little diary for ${b.name}`;
+document.querySelectorAll("#name1,#name2,#name7").forEach(el => el.textContent = b.name);
+document.getElementById("age2").textContent = b.age;
+document.getElementById("opening").textContent = b.openingLine;
+document.getElementById("letter").textContent = b.letter;
+document.getElementById("portrait").src = b.potrait || "images/raney.png";
+const labels = {
+  smp: ["SMP days", "somewhere in between"],
+  sma: ["SMA days", "growing up, apparently"],
+  now: ["right now", `${b.age} looks good on you`]
+};
+document.getElementById("timeline").innerHTML = Object.entries(b.photos).map(([key,path]) => {
+  const [caption,sub] = labels[key] || [key,"a little memory"];
+  return `<article class="polaroid"><img src="${path}" alt="${caption}" loading="lazy"><b>${caption}</b><span>${sub}</span></article>`;
+}).join("");
+function go(n) {
+  document.querySelectorAll(".page").forEach(page => page.classList.remove("active"));
+  document.getElementById(`p${n}`).classList.add("active");
+  window.scrollTo({top:0,behavior:"smooth"});
 }
-function next(n){document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));document.getElementById("s"+n).classList.add("active");window.scrollTo(0,0);if(n===2)setTimeout(()=>document.getElementById("bar").style.width="100%",100)}
 function reveal(){document.getElementById("reveal").classList.add("show")}
-function celebrate(){const c=document.getElementById("confetti");c.innerHTML="";for(let i=0;i<90;i++){const x=document.createElement("i");x.style.left=Math.random()*100+"%";x.style.animationDelay=Math.random()*1.3+"s";x.style.transform="rotate("+Math.random()*360+"deg)";c.appendChild(x)}setTimeout(()=>c.innerHTML="",4500)}
-function openMusic(){if(b.songLink)window.open(b.songLink,"_blank");}
+function openMusic(){if(b.songLink) window.open(b.songLink,"_blank","noopener,noreferrer")}
+function celebrate(){
+  const holder=document.getElementById("confetti");
+  holder.innerHTML="";
+  for(let i=0;i<100;i++){
+    const bit=document.createElement("i");
+    bit.style.left=Math.random()*100+"%";
+    bit.style.background=["#c98f91","#9ba58b","#d7bd83","#b8b6a4"][i%4];
+    bit.style.animationDelay=Math.random()*1.2+"s";
+    bit.style.transform=`rotate(${Math.random()*360}deg)`;
+    holder.appendChild(bit);
+  }
+  setTimeout(()=>holder.innerHTML="",4500);
+}
 </script>
 </body>
 </html>
