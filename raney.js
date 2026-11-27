@@ -10,7 +10,7 @@ const birthday = {
   },
   potrait: "images/raney.png",
   letter: `before anything else, i hope you know how happy i am that today gets to be another day i celebrate u, and somehow,
-after knowing you for almost all of my life, i still feel so lucky that i get to witness another year of ur life.
+after knowing you for almost all of my life, i still feel so lucky that i get to witness another year of ur life neyy
 
 i hope this new chapter brings u so many little reasons to smile,
 moments that make your heart feel full, and people who remind u just how loved u are!!
@@ -23,9 +23,11 @@ there will be days when things feel too heavy, when u question yourself, or when
 but please, never let those moments convince you that you are not worthy of love, happiness, or all the beautiful things life has to offer.
 
 you are so much more than your mistakes, your bad days, or the things you think you should've done differently.
-you are precious simply because u are YOU, and i hope you never forget that.
+you are precious simply because u are YOU, and i hope you never forget that. terima kasih yaa sudah selalu berusaha hadir di hidup orang orang
+disekitar kamu, berusaha tetep jadi orang baik meskipun kadang dunia jahat, terima kasih sudah pilih buat stay disini dan tahan diri kamu untuk
+hurting yourself yaa ney, maaf kalau aku ga 100% hadir di setiap moment kamu, but u should know that i will always care abt u okey dokey lokey
 
-i'm so proud of the person you've become, and i'll always be proud of you for continuing to move forward,
+i'm so proud of the person you've become, and i'll always be proud of you for continuing to move forward 
 even when it isn't easy. and honestly, thank you for still being here until this very second.
 thank you for making it this far, for staying, for growing, and for becoming the person i get to call my raney today.
 
